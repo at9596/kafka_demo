@@ -1,0 +1,1 @@
+KAFKA = Kafka.new([ENV.fetch("KAFKA_BROKER_URL", "localhost:9092")], client_id: "rails_kafka_demo")
